@@ -38,7 +38,7 @@ If you’re working on a data project and need analytical support, I’d love to
 
 ## Links
 - Portfolio: https://github.com/Chinnisa-Elvy  
-- Resume: ADD_RESUME_LINK_HERE  
+- Resume: https://docs.google.com/document/d/1xz52ZdF8ueT0nlONc1ZblEUEDuYFUyvxhjtJOC1rNls/edit?usp=sharing
 - LinkedIn: https://www.linkedin.com/in/chinnisa-elvy-2a1b222aa  
 
 📍 Open to relocation
